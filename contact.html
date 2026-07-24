@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Request a Quote | LuxeRest</title>
+<meta name="description" content="Contact LuxeRest for a quote on beds, bed bases, mattresses and headboards. Call, WhatsApp or email us, or visit our Johannesburg South workshop.">
+<link rel="icon" type="image/png" href="images/logo-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="LuxeRest — Premium Beds &amp; Mattresses"><small>Est. Johannesburg South</small></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="hospitality.html">Hospitality &amp; Bulk Supply</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="nav-cta" href="contact.html">Request a Quote</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow eyebrow--light">Contact</span>
+    <h1>Let's talk sizes, quantities and delivery.</h1>
+    <p>Fill in the form and send it straight to us via email or WhatsApp — no account or sign-up needed.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid grid--2" style="align-items:flex-start; gap:60px;">
+
+      <div>
+        <span class="eyebrow">Request a Quote</span>
+        <h2>Tell us what you need.</h2>
+        <form id="quoteForm" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="qName">Full Name</label>
+              <input type="text" id="qName" name="qName" required>
+            </div>
+            <div>
+              <label for="qPhone">Phone Number</label>
+              <input type="tel" id="qPhone" name="qPhone" required>
+            </div>
+            <div class="full">
+              <label for="qEmail">Your Email</label>
+              <input type="email" id="qEmail" name="qEmail" required placeholder="you@example.com">
+            </div>
+            <div>
+              <label for="qProduct">Product Interested In</label>
+              <select id="qProduct" name="qProduct">
+                <option>Bed Base</option>
+                <option>Mattress</option>
+                <option>Headboard</option>
+                <option>Bulk / Hospitality Order</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div>
+              <label for="qSize">Size</label>
+              <select id="qSize" name="qSize">
+                <option>Single (91.5 x 188 cm)</option>
+                <option>Single XL (91.5 x 200 cm)</option>
+                <option>Three Quarter (107 x 188 cm)</option>
+                <option>Three Quarter XL (107 x 200 cm)</option>
+                <option>Double (137 x 188 cm)</option>
+                <option>Double XL (137 x 200 cm)</option>
+                <option selected>Queen (152 x 188 cm)</option>
+                <option>Queen XL (152 x 200 cm)</option>
+                <option>King (183 x 188 cm)</option>
+                <option>King XL (183 x 200 cm)</option>
+                <option>Custom / Not sure</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="qQty">Quantity</label>
+              <input type="text" id="qQty" name="qQty" placeholder="e.g. 1 for home, 20 for a guest house">
+            </div>
+            <div class="full">
+              <label for="qDetails">Additional Details</label>
+              <textarea id="qDetails" name="qDetails" placeholder="Delivery area, timeline, custom requirements..."></textarea>
+            </div>
+            <!-- Honeypot: hidden from real visitors, bots tend to fill it in -->
+            <div class="full" style="position:absolute;left:-9999px;" aria-hidden="true">
+              <label for="qHoneypot">Leave this field blank</label>
+              <input type="text" id="qHoneypot" name="qHoneypot" tabindex="-1" autocomplete="off">
+            </div>
+          </div>
+          <div class="hero-actions" style="margin-top:26px;">
+            <button type="button" id="sendEmailBtn" class="btn btn-primary">Send Request</button>
+            <button type="button" id="sendEmailBtn" class="btn btn-primary">Send via Email</button>
+            <button type="button" id="sendWhatsAppBtn" class="btn btn-dark">Send via WhatsApp</button>
+          </div>
+            <p style="margin-top:16px;font-size:13px;color:var(--mist);">These buttons open your own email app or WhatsApp with the message pre-filled — you'll need to hit send yourself.</p>
+        </form>
+      </div>
+
+      <div>
+        <span class="eyebrow">Direct Contact</span>
+        <h2>Reach us directly.</h2>
+        <ul class="contact-list">
+          <li>
+            <span class="k">Phone</span>
+            <details class="contact-choice">
+              <summary>068 808 2059</summary>
+              <div class="contact-choice-options">
+                <a href="tel:+27688082059">Call</a>
+                <a href="https://wa.me/27688082059" target="_blank" rel="noopener">WhatsApp</a>
+              </div>
+            </details>
+          </li>
+          <li>
+            <span class="k">Phone</span>
+            <details class="contact-choice">
+              <summary>063 955 7947</summary>
+              <div class="contact-choice-options">
+                <a href="tel:+27639557947">Call</a>
+                <a href="https://wa.me/27639557947" target="_blank" rel="noopener">WhatsApp</a>
+              </div>
+            </details>
+          </li>
+          <li>
+            <span class="k">Phone</span>
+            <details class="contact-choice">
+              <summary>060 616 9157</summary>
+              <div class="contact-choice-options">
+                <a href="tel:+27606169157">Call</a>
+                <a href="https://wa.me/27606169157" target="_blank" rel="noopener">WhatsApp</a>
+              </div>
+            </details>
+          </li>
+          <li><span class="k">Email</span><a href="mailto:luxerest29@gmail.com">luxerest29@gmail.com</a></li>
+          <li><span class="k">Address</span><span>61 Cycad Street, Kibler Park, Alveda, Johannesburg South, 2091, South Africa</span></li>
+        </ul>
+
+        <div style="margin-top:36px;">
+          <span class="eyebrow">Payment &amp; Delivery</span>
+          <div class="spec-row"><span>Deposit</span><span>50% to start manufacturing</span></div>
+          <div class="spec-row"><span>Balance</span><span>Due before delivery or collection</span></div>
+          <div class="spec-row"><span>Delivery</span><span>Nationwide, cost by location</span></div>
+          <div class="spec-row"><span>Collection</span><span>Available from Johannesburg South</span></div>
+          <div class="spec-row"><span>Bulk Orders</span><span>Quoted separately</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>LuxeRest</h4>
+        <p>Premium beds, bed bases &amp; mattresses, manufactured in Johannesburg South.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="products.html">Products</a><br>
+        <a href="hospitality.html">Hospitality &amp; Bulk Supply</a><br>
+        <a href="gallery.html">Gallery</a><br>
+        <a href="about.html">About Us</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="https://wa.me/27688082059" target="_blank" rel="noopener">068 808 2059 (WhatsApp)</a><br>
+        <a href="tel:+27639557947">063 955 7947</a><br>
+        <a href="mailto:luxerest29@gmail.com">luxerest29@gmail.com</a>
+      </div>
+      <div>
+        <h4>Address</h4>
+        <p>61 Cycad Street, Kibler Park,<br>Alveda, Johannesburg South, 2091</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> LuxeRest.Quality you can trust, comfort you deserve.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/27606169157?text=Hi%20LuxeRest%2C%20I%27d%20like%20a%20quote" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">&#9743;</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
